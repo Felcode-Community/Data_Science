@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # bank system to help account check their balances
 
 # class - plan or a design used to create an object/ blueprint/template
@@ -24,3 +25,13 @@ shirlyn = Bank(110000)
 shirlyn.deposit(2300)
 print(shirlyn.show_balance())
 
+=======
+# taking the input from user
+username = input("Enter your name: ")
+
+name = "Data"
+
+while name == username:
+    print("Welcome home")
+    break
+>>>>>>> origin/master
